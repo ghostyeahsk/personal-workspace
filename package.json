@@ -1,0 +1,14 @@
+{
+  "name": "personal-workspace",
+  "version": "1.0.0",
+  "description": "自托管个人效率与知识中枢（任务项目、双向链接笔记、灵感速记、日程时间线、番茄专注与习惯打卡）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "dev": "node --watch src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
